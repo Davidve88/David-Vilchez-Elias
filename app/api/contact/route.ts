@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { Resend } from "resend";
 
 interface ContactPayload {
   name?: string;
@@ -40,20 +41,33 @@ export async function POST(request: NextRequest) {
     );
   }
 
-  // NOTE: No email service is wired up yet. For now we just validate and
-  // log the submission server-side. When a Resend API key is available,
-  // plug it in here, e.g.:
-  //
-  //   import { Resend } from "resend";
-  //   const resend = new Resend(process.env.RESEND_API_KEY);
-  //   await resend.emails.send({
-  //     from: "portfolio@davidvilchez.dev",
-  //     to: "david.vilchez.e@gmail.com",
-  //     subject: `New portfolio contact from ${name}`,
-  //     text: message,
-  //     replyTo: email,
-  //   });
-  console.log("[contact] New submission:", { name, email, message });
+  const apiKey = process.env.RESEND_API_KEY;
+  const toEmail = process.env.CONTACT_TO_EMAIL ?? "david.vilchez.e@gmail.com";
+
+  if (!apiKey) {
+    console.log("[contact] RESEND_API_KEY missing, logging only:", { name, email, message });
+    return NextResponse.json({ success: true });
+  }
+
+  try {
+    const resend = new Resend(apiKey);
+    // No custom domain is verified yet, so sending uses Resend's shared
+    // onboarding sender. Once a domain is verified, switch `from` to
+    // something like "portfolio@davidvilchez.com".
+    await resend.emails.send({
+      from: "Portfolio Contact <onboarding@resend.dev>",
+      to: toEmail,
+      subject: `New portfolio contact from ${name}`,
+      text: `From: ${name} <${email}>\n\n${message}`,
+      replyTo: email,
+    });
+  } catch (err) {
+    console.error("[contact] Failed to send email:", err);
+    return NextResponse.json(
+      { success: false, error: "Failed to send message. Please try again later." },
+      { status: 502 }
+    );
+  }
 
   return NextResponse.json({ success: true });
 }
