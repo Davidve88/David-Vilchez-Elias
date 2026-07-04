@@ -1,0 +1,33 @@
+{
+  "slug": "ikigai-companion",
+  "url": "https://ikigai-nu.vercel.app/",
+  "year": "2025",
+  "builtWith": {
+    "en": "Built with no-code / AI tools",
+    "es": "Construido con herramientas no-code / IA"
+  },
+  "title": {
+    "en": "Ikigai Companion",
+    "es": "Ikigai Companion"
+  },
+  "tagline": {
+    "en": "An AI-powered reflection tool for discovering your life path.",
+    "es": "Una herramienta de reflexión con IA para descubrir tu camino de vida."
+  },
+  "summary": {
+    "en": "A guided, AI-powered reflection experience based on the Japanese ikigai philosophy, helping people explore purpose across four pillars with sessions that persist so reflection can continue over time.",
+    "es": "Una experiencia de reflexión guiada por IA basada en la filosofía japonesa del ikigai, que ayuda a las personas a explorar su propósito a través de cuatro pilares, con sesiones persistentes para continuar la reflexión con el tiempo."
+  },
+  "problem": {
+    "en": "Finding a sense of direction or purpose can feel abstract and overwhelming. Most self-reflection exercises are one-off worksheets that get abandoned halfway through, without structure or continuity.",
+    "es": "Encontrar un sentido de dirección o propósito puede sentirse abstracto y abrumador. La mayoría de los ejercicios de autorreflexión son plantillas de una sola vez que se abandonan a la mitad, sin estructura ni continuidad."
+  },
+  "whoFor": {
+    "en": "Anyone navigating a career or life transition who wants a structured, low-pressure way to reflect on purpose — using the ikigai framework of what you love, what you're good at, what the world needs, and what you can be paid for.",
+    "es": "Cualquier persona atravesando una transición de carrera o de vida que quiera una forma estructurada y sin presión de reflexionar sobre su propósito, usando el marco del ikigai: lo que amas, en lo que eres bueno, lo que el mundo necesita y por lo que te pueden pagar."
+  },
+  "howItWorks": {
+    "en": "The companion walks users through the four ikigai pillars in a conversational, AI-guided format. Sessions are persistent and resumable, so users can pick up their reflection where they left off instead of starting over, gradually building a clearer picture of where those four pillars intersect.",
+    "es": "El companion guía a los usuarios a través de los cuatro pilares del ikigai en un formato conversacional guiado por IA. Las sesiones son persistentes y reanudables, por lo que los usuarios pueden retomar su reflexión donde la dejaron en lugar de empezar de nuevo, construyendo gradualmente una imagen más clara de dónde se intersectan esos cuatro pilares."
+  }
+}

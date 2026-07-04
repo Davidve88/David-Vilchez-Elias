@@ -1,0 +1,57 @@
+{
+  "slug": "mascerca-ecommerce",
+  "category": "digital-marketing",
+  "client": "MasCerca (own venture)",
+  "industry": "E-commerce / Digital Ads / Growth Marketing",
+  "year": "2021-2022",
+  "role": {
+    "en": "Founder, Product Lead & Marketing Lead",
+    "es": "Fundador, Líder de Producto y Líder de Marketing"
+  },
+  "tags": ["E-commerce", "Digital Ads", "Campaign Management", "Growth Marketing"],
+  "featured": false,
+  "title": {
+    "en": "MasCerca - E-commerce",
+    "es": "MasCerca - E-commerce"
+  },
+  "summary": {
+    "en": "Founding and growing a full-service e-commerce platform that helped small Peruvian businesses sell online, finalist in Startup Peru 8G+.",
+    "es": "Fundando y haciendo crecer una plataforma de e-commerce full-service que ayudó a pequeños negocios peruanos a vender en línea, finalista de Startup Perú 8G+."
+  },
+  "context": {
+    "en": "In Peru, only around 5% of businesses sold online, with adoption even lower outside major cities. Small businesses in provinces like Trujillo relied heavily on physical foot traffic and informal digital channels such as WhatsApp and Facebook. While some sellers experimented with digital tools, they faced major barriers including limited time, operational complexity, logistics constraints, and lack of structured e-commerce systems. Buyers, in turn, were hesitant to complete online transactions and preferred conversational, trust-based purchasing behaviors.",
+    "es": "En Perú, solo alrededor del 5% de los negocios vendían en línea, con una adopción aún más baja fuera de las principales ciudades. Los pequeños negocios en provincias como Trujillo dependían fuertemente del tráfico físico y de canales digitales informales como WhatsApp y Facebook. Aunque algunos vendedores experimentaban con herramientas digitales, enfrentaban grandes barreras: tiempo limitado, complejidad operativa, restricciones logísticas y falta de sistemas de e-commerce estructurados. Los compradores, por su parte, dudaban en completar transacciones en línea y preferían un comportamiento de compra conversacional basado en la confianza."
+  },
+  "objective": {
+    "en": "Enable small businesses to access e-commerce opportunities. Reduce operational and technological barriers for sellers. Build trust in online purchasing for buyers. Design and launch a scalable digital commerce platform adapted to local behavior.",
+    "es": "Permitir que los pequeños negocios accedan a oportunidades de e-commerce. Reducir las barreras operativas y tecnológicas para los vendedores. Construir confianza en la compra en línea para los compradores. Diseñar y lanzar una plataforma de comercio digital escalable adaptada al comportamiento local."
+  },
+  "contribution": {
+    "en": "Identified market gap and opportunity through research. Defined product concept and value proposition. Conducted user research with buyers and sellers. Developed personas and Jobs-to-be-Done frameworks. Mapped user journeys and service flows. Designed full-service e-commerce model (including logistics and payments). Defined product scope and operational model. Led marketing and growth strategy. Managed experimentation and product iteration. Coordinated contractors and freelancers.",
+    "es": "Identifiqué la brecha y oportunidad de mercado mediante investigación. Definí el concepto de producto y la propuesta de valor. Realicé investigación de usuarios con compradores y vendedores. Desarrollé personas y marcos Jobs-to-be-Done. Mapeé user journeys y flujos de servicio. Diseñé un modelo de e-commerce full-service (incluyendo logística y pagos). Definí el alcance del producto y el modelo operativo. Lideré la estrategia de marketing y crecimiento. Gestioné la experimentación e iteración de producto. Coordiné contratistas y freelancers."
+  },
+  "process": {
+    "en": "Market analysis of e-commerce adoption in Peru. Interviews with 16 stakeholders (8 buyers, 8 sellers). Identification of behavioral and operational barriers. Definition of personas and user needs. Service design of end-to-end commerce experience. Integration of payment solutions (Yape, Plin, card payments). Development of logistics workflow (storage, picking, packing, shipping). Continuous testing of acquisition and conversion strategies. Iteration based on early user feedback.",
+    "es": "Análisis de mercado de la adopción de e-commerce en Perú. Entrevistas con 16 stakeholders (8 compradores, 8 vendedores). Identificación de barreras conductuales y operativas. Definición de personas y necesidades de usuario. Diseño de servicio de la experiencia de comercio end-to-end. Integración de soluciones de pago (Yape, Plin, pagos con tarjeta). Desarrollo del flujo logístico (almacenamiento, picking, empaque, envío). Pruebas continuas de estrategias de adquisición y conversión. Iteración basada en feedback temprano de usuarios."
+  },
+  "insights": {
+    "en": "Sellers were aware of digital channels but lacked time and operational capacity to manage them. WhatsApp and Facebook were commonly used but not scalable for structured commerce. Logistics (not just digital presence) was a core barrier to e-commerce adoption. Buyers preferred conversational purchasing over traditional checkout flows. Trust was a major barrier, especially regarding product quality and online payments. Flexible payment options (mobile wallets like Yape and Plin) increased willingness to purchase. Reducing operational load for sellers was more important than building advanced digital tools.",
+    "es": "Los vendedores conocían los canales digitales pero carecían del tiempo y la capacidad operativa para gestionarlos. WhatsApp y Facebook eran de uso común pero no escalables para un comercio estructurado. La logística (no solo la presencia digital) era una barrera central para la adopción del e-commerce. Los compradores preferían una compra conversacional sobre los flujos de checkout tradicionales. La confianza era una barrera importante, especialmente respecto a la calidad del producto y los pagos en línea. Las opciones de pago flexibles (billeteras móviles como Yape y Plin) aumentaron la disposición a comprar. Reducir la carga operativa de los vendedores era más importante que construir herramientas digitales avanzadas."
+  },
+  "outcomes": {
+    "en": "59% increase in sales (2022 vs 2021). 22% increase in number of sellers on the platform. NPS between 50-65 across users. Selected as finalist in Startup Peru 8G+ incubation program. Validated demand for managed e-commerce model in underserved regions.",
+    "es": "Aumento del 59% en ventas (2022 vs 2021). Aumento del 22% en el número de vendedores en la plataforma. NPS entre 50-65 entre los usuarios. Seleccionado como finalista en el programa de incubación Startup Perú 8G+. Demanda validada para un modelo de e-commerce gestionado en regiones desatendidas."
+  },
+  "learnings": {
+    "en": "In emerging digital markets, operational barriers are often more critical than digital access. Trust-building mechanisms (payments, product visibility) are essential for adoption. Simplifying execution for sellers can be more valuable than offering more features. Marketplace success depends on reducing friction for both sides of the ecosystem. Early-stage experimentation is critical to validate behavioral assumptions.",
+    "es": "En mercados digitales emergentes, las barreras operativas suelen ser más críticas que el acceso digital. Los mecanismos de generación de confianza (pagos, visibilidad de producto) son esenciales para la adopción. Simplificar la ejecución para los vendedores puede ser más valioso que ofrecer más funcionalidades. El éxito del marketplace depende de reducir la fricción para ambos lados del ecosistema. La experimentación en etapa temprana es crítica para validar supuestos conductuales."
+  },
+  "strategicApproach": {
+    "en": "I identified and validated the opportunity through user research with buyers and sellers, combined with market analysis and behavioral observation. Based on interviews and field insights, I developed personas, Jobs-to-be-Done, and end-to-end user journeys. This informed the design of a full-service commerce model that integrated sales, communication, payments, and logistics. The product was continuously tested and refined through real user feedback, alongside marketing experiments focused on trust-building and adoption in a low-e-commerce environment.",
+    "es": "Identifiqué y validé la oportunidad mediante investigación de usuarios con compradores y vendedores, combinada con análisis de mercado y observación conductual. A partir de entrevistas e insights de campo, desarrollé personas, Jobs-to-be-Done y user journeys end-to-end. Esto guió el diseño de un modelo de comercio full-service que integraba ventas, comunicación, pagos y logística. El producto se probó y refinó continuamente mediante feedback real de usuarios, junto con experimentos de marketing enfocados en generar confianza y adopción en un entorno de bajo e-commerce."
+  },
+  "strategy": {
+    "en": "MasCerca was designed as a full-service e-commerce platform that reduced operational complexity for small businesses while adapting to local buying behaviors. Instead of requiring sellers to manage digital storefronts, communication, payments, and logistics independently, the platform centralized these functions. The service model prioritized trust-building, simplicity, and accessibility for both buyers and sellers, particularly in underserved regional markets. The strategy focused on enabling participation in e-commerce rather than simply digitizing storefronts.",
+    "es": "MasCerca se diseñó como una plataforma de e-commerce full-service que reducía la complejidad operativa para los pequeños negocios mientras se adaptaba a los comportamientos de compra locales. En lugar de exigir que los vendedores gestionaran tiendas digitales, comunicación, pagos y logística de forma independiente, la plataforma centralizaba estas funciones. El modelo de servicio priorizó la generación de confianza, la simplicidad y la accesibilidad tanto para compradores como vendedores, particularmente en mercados regionales desatendidos. La estrategia se enfocó en habilitar la participación en el e-commerce en lugar de simplemente digitalizar vitrinas."
+  }
+}

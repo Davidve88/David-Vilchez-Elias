@@ -1,0 +1,57 @@
+{
+  "slug": "digital-girls-peru",
+  "category": "innovation",
+  "client": "Laboratory of Government and Digital Transformation & Inter-American Development Bank",
+  "industry": "Public Sector / Education / Digital Inclusion",
+  "year": "2024-2025",
+  "role": {
+    "en": "Service Design Consultant",
+    "es": "Consultor de Diseño de Servicios"
+  },
+  "tags": ["Human-Centered Design", "Workshop Facilitation", "Service Design"],
+  "featured": true,
+  "title": {
+    "en": "Service Design for \"Digital Girls Peru\"",
+    "es": "Diseño de Servicio para \"Digital Girls Perú\""
+  },
+  "summary": {
+    "en": "Designing an inclusive service model to bring digital-skills training to girls living in poverty and social exclusion across Peru.",
+    "es": "Diseñando un modelo de servicio inclusivo para llevar capacitación en habilidades digitales a niñas en situación de pobreza y exclusión social en Perú."
+  },
+  "context": {
+    "en": "Digital Girls Peru was created to reduce the gender gap in STEM by providing digital skills training to girls aged 8-14. After four successful editions reaching more than 7,000 participants nationwide, the program sought to expand its impact toward girls living in vulnerable conditions, including poverty and social exclusion. The challenge was to design a service model capable of increasing access and participation while accounting for the realities of underserved communities.",
+    "es": "Digital Girls Perú se creó para reducir la brecha de género en STEM brindando capacitación en habilidades digitales a niñas de 8 a 14 años. Después de cuatro ediciones exitosas que alcanzaron a más de 7,000 participantes a nivel nacional, el programa buscó expandir su impacto hacia niñas en condiciones vulnerables, incluyendo pobreza y exclusión social. El reto era diseñar un modelo de servicio capaz de aumentar el acceso y la participación considerando las realidades de comunidades desatendidas."
+  },
+  "objective": {
+    "en": "Understand barriers affecting participation and access. Adapt the program to the realities of vulnerable communities. Design a scalable and culturally relevant service model. Increase engagement among girls, families, schools, and local stakeholders.",
+    "es": "Entender las barreras que afectan la participación y el acceso. Adaptar el programa a las realidades de comunidades vulnerables. Diseñar un modelo de servicio escalable y culturalmente relevante. Aumentar el compromiso de niñas, familias, escuelas y actores locales."
+  },
+  "contribution": {
+    "en": "Analyzed qualitative research findings. Identified and synthesized key insights. Defined and documented design principles. Developed stakeholder maps, personas, journeys, service blueprints, and user flows. Designed and facilitated persona-development and ideation workshops. Prioritized concepts based on research and design principles. Developed a communication framework to support stakeholder engagement.",
+    "es": "Analicé los hallazgos de la investigación cualitativa. Identifiqué y sinteticé insights clave. Definí y documenté principios de diseño. Desarrollé mapas de stakeholders, personas, journeys, service blueprints y flujos de usuario. Diseñé y facilité talleres de desarrollo de personas e ideación. Prioricé conceptos con base en la investigación y los principios de diseño. Desarrollé un marco de comunicación para apoyar el involucramiento de stakeholders."
+  },
+  "process": {
+    "en": "Analysis of interviews conducted with students, parents, and educators. Insight generation and synthesis. Definition of human-centered design principles. Stakeholder mapping. Persona development. Workshop facilitation. Ideation and prioritization sessions. User journey and service blueprint development. Communication framework creation.",
+    "es": "Análisis de entrevistas realizadas con estudiantes, padres y educadores. Generación y síntesis de insights. Definición de principios de diseño centrado en el humano. Mapeo de stakeholders. Desarrollo de personas. Facilitación de talleres. Sesiones de ideación y priorización. Desarrollo de user journeys y service blueprints. Creación de marco de comunicación."
+  },
+  "insights": {
+    "en": "Significant technological limitations existed in target schools. Gender stereotypes influenced participation and expectations. Teachers and parents played a critical role in enabling engagement. Female role models increased motivation and aspiration. Technology was perceived as valuable only when connected to practical benefits. Some initial concepts assumed access to resources that were unavailable in the target context.",
+    "es": "Existían limitaciones tecnológicas significativas en las escuelas objetivo. Los estereotipos de género influían en la participación y las expectativas. Docentes y padres jugaban un rol crítico para habilitar el compromiso. Los referentes femeninos aumentaban la motivación y la aspiración. La tecnología se percibía como valiosa solo cuando se conectaba con beneficios prácticos. Algunos conceptos iniciales asumían acceso a recursos que no estaban disponibles en el contexto objetivo."
+  },
+  "outcomes": {
+    "en": "Design principles approved by government stakeholders. Development of a complete service design framework. Creation of implementation and engagement tools. Findings informed the design of a pilot program later implemented in selected schools. Human-centered evidence helped reshape initial assumptions about feasibility and accessibility.",
+    "es": "Principios de diseño aprobados por stakeholders gubernamentales. Desarrollo de un marco de diseño de servicio completo. Creación de herramientas de implementación y engagement. Los hallazgos informaron el diseño de un programa piloto implementado posteriormente en escuelas seleccionadas. La evidencia centrada en el humano ayudó a replantear las suposiciones iniciales sobre viabilidad y accesibilidad."
+  },
+  "learnings": {
+    "en": "Inclusive innovation requires understanding contextual constraints before designing solutions. Participation depends on the broader support ecosystem, not only on end users. Service design can reveal implementation barriers that traditional planning overlooks. Research is most valuable when it influences decisions and design choices.",
+    "es": "La innovación inclusiva requiere entender las restricciones contextuales antes de diseñar soluciones. La participación depende del ecosistema de apoyo más amplio, no solo de los usuarios finales. El diseño de servicios puede revelar barreras de implementación que la planificación tradicional pasa por alto. La investigación es más valiosa cuando influye en decisiones y elecciones de diseño."
+  },
+  "strategicApproach": {
+    "en": "I joined the project after the research phase to analyze findings from interviews with students, parents, and educators across multiple regions. Using a human-centered design approach, I synthesized insights, defined design principles, and translated research into actionable service concepts. Through stakeholder mapping, persona development, workshops, user journeys, service blueprints, and communication planning, the project aligned government institutions, educators, and community actors around a shared vision for implementation.",
+    "es": "Me uní al proyecto después de la fase de investigación para analizar los hallazgos de entrevistas con estudiantes, padres y educadores en múltiples regiones. Usando un enfoque de diseño centrado en el humano, sinteticé insights, definí principios de diseño y traduje la investigación en conceptos de servicio accionables. A través de mapeo de stakeholders, desarrollo de personas, talleres, user journeys, service blueprints y planificación de comunicación, el proyecto alineó a instituciones de gobierno, educadores y actores comunitarios en torno a una visión compartida para la implementación."
+  },
+  "strategy": {
+    "en": "The service model was designed around three pillars: digital skills development, empowerment, and community involvement. Rather than assuming access to technology, the design prioritized solutions that could adapt to local realities and available resources. Research insights were translated into design principles that guided concept evaluation and decision-making throughout the project. The resulting service model focused not only on participants, but also on the ecosystem surrounding them, including families, teachers, institutions, and local stakeholders whose support was essential for long-term participation and impact.",
+    "es": "El modelo de servicio se diseñó en torno a tres pilares: desarrollo de habilidades digitales, empoderamiento e involucramiento comunitario. En lugar de asumir acceso a tecnología, el diseño priorizó soluciones adaptables a las realidades locales y los recursos disponibles. Los insights de investigación se tradujeron en principios de diseño que guiaron la evaluación de conceptos y la toma de decisiones durante todo el proyecto. El modelo de servicio resultante se enfocó no solo en las participantes, sino también en el ecosistema que las rodea, incluyendo familias, docentes, instituciones y actores locales cuyo apoyo fue esencial para la participación y el impacto de largo plazo."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "marketing-buddy",
+  "url": "https://marketing-budy.vercel.app/",
+  "year": "2025",
+  "builtWith": {
+    "en": "Built with no-code / AI tools",
+    "es": "Construido con herramientas no-code / IA"
+  },
+  "title": {
+    "en": "Marketing Buddy",
+    "es": "Marketing Buddy"
+  },
+  "tagline": {
+    "en": "An AI-powered marketing strategy tool for entrepreneurs.",
+    "es": "Una herramienta de estrategia de marketing con IA para emprendedores."
+  },
+  "summary": {
+    "en": "A lightweight AI tool that helps entrepreneurs and small business owners define the basic building blocks of a marketing strategy before creating content.",
+    "es": "Una herramienta ligera de IA que ayuda a emprendedores y dueños de pequeños negocios a definir los elementos básicos de una estrategia de marketing antes de crear contenido."
+  },
+  "problem": {
+    "en": "Many entrepreneurs and small business owners jump straight into posting content on social media without a clear strategy behind it, leading to inconsistent messaging, wasted effort, and content that doesn't move the business forward.",
+    "es": "Muchos emprendedores y dueños de pequeños negocios se lanzan directamente a publicar contenido en redes sociales sin una estrategia clara detrás, lo que genera mensajes inconsistentes, esfuerzo desperdiciado y contenido que no impulsa el negocio."
+  },
+  "whoFor": {
+    "en": "Entrepreneurs, solopreneurs, and small business owners who need to define the fundamentals of their marketing strategy — audience, positioning, and goals — before investing time in content creation.",
+    "es": "Emprendedores, solopreneurs y dueños de pequeños negocios que necesitan definir los fundamentos de su estrategia de marketing — audiencia, posicionamiento y objetivos — antes de invertir tiempo en la creación de contenido."
+  },
+  "howItWorks": {
+    "en": "Marketing Buddy guides users through a structured, conversational process to define the basic elements of a marketing strategy — helping them clarify who they are talking to, what they stand for, and what they want to achieve — so that content creation becomes purposeful rather than random.",
+    "es": "Marketing Buddy guía a los usuarios a través de un proceso estructurado y conversacional para definir los elementos básicos de una estrategia de marketing, ayudándolos a clarificar a quién le hablan, qué representan y qué quieren lograr, para que la creación de contenido tenga un propósito y no sea aleatoria."
+  }
+}
