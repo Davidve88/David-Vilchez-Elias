@@ -20,7 +20,7 @@ export default function CaseStudyCard({
   return (
     <Link
       href={`/${lang}/work/${caseStudy.slug}`}
-      className={`hover-lift group flex flex-col justify-between rounded-2xl border border-border bg-card p-6 shadow-sm hover:border-transparent hover:shadow-xl sm:p-8 ${
+      className={`hover-lift group flex flex-col justify-between rounded-2xl border border-border bg-transparent p-6 transition-colors sm:p-8 ${
         featuredLarge ? "sm:col-span-2 sm:row-span-1" : ""
       }`}
     >
@@ -32,7 +32,7 @@ export default function CaseStudyCard({
           <span className="text-muted">{caseStudy.year}</span>
         </div>
         <h3
-          className={`mb-2 font-serif font-semibold leading-tight text-foreground ${
+          className={`mb-2 font-display font-bold leading-tight text-foreground ${
             featuredLarge ? "text-2xl sm:text-3xl" : "text-xl"
           }`}
         >
@@ -47,7 +47,7 @@ export default function CaseStudyCard({
         {caseStudy.tags.slice(0, 3).map((tag) => (
           <span
             key={tag}
-            className={`rounded-full px-2.5 py-1 text-xs font-medium ${colors.bg} ${colors.text}`}
+            className="rounded-full bg-white/5 px-2.5 py-1 text-xs font-medium text-muted"
           >
             {tag}
           </span>

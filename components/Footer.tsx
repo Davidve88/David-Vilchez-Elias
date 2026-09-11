@@ -7,7 +7,7 @@ export default function Footer({ lang }: { lang: Lang }) {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="mt-auto w-full border-t border-border bg-ink text-background/80">
+    <footer className="mt-auto w-full border-t border-border bg-background-alt text-muted">
       <div className="mx-auto flex max-w-5xl flex-col gap-4 px-6 py-10 text-sm sm:flex-row sm:items-center sm:justify-between">
         <p>
           &copy; {year} {siteConfig.name}. {dict.footer.rights}

@@ -1,42 +1,48 @@
 @import "tailwindcss";
 
 :root {
-  --background: #faf6ee;
-  --background-alt: #f2e8d8;
-  --foreground: #241b13;
-  --muted: #6e6053;
-  --accent: #c1502e;
-  --accent-dark: #9c3d21;
-  --accent-soft: #f0dcc9;
-  --teal: #295c52;
-  --teal-dark: #1c4038;
-  --teal-soft: #dbe8e2;
-  --gold: #c98a1f;
-  --gold-dark: #96660f;
-  --gold-soft: #f3e2bd;
-  --ink: #241b13;
-  --border: #e4d5bf;
-  --card: #fffbf4;
+  /* Ink surfaces */
+  --background: #12161c;
+  --background-alt: #1a2029;
+  --background-light: #f5f5f2;
+
+  /* Text */
+  --foreground: #f5f5f2;
+  --foreground-on-light: #12161c;
+  --muted: #9aa0a8;
+  --muted-on-light: #55606b;
+
+  /* Accent — one bold lime, used deliberately */
+  --accent: #d4f34a;
+  --accent-dark: #b9d93a;
+  --accent-soft: rgba(212, 243, 74, 0.14);
+
+  --ink: #12161c;
+  --card: #1a2029;
+  --border: rgba(245, 245, 242, 0.12);
+  --border-on-light: rgba(18, 22, 28, 0.14);
+
+  /* Easing (emil-animate/STANDARDS.md) */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-background-alt: var(--background-alt);
+  --color-background-light: var(--background-light);
   --color-foreground: var(--foreground);
+  --color-foreground-on-light: var(--foreground-on-light);
   --color-muted: var(--muted);
+  --color-muted-on-light: var(--muted-on-light);
   --color-accent: var(--accent);
   --color-accent-dark: var(--accent-dark);
   --color-accent-soft: var(--accent-soft);
-  --color-teal: var(--teal);
-  --color-teal-dark: var(--teal-dark);
-  --color-teal-soft: var(--teal-soft);
-  --color-gold: var(--gold);
-  --color-gold-dark: var(--gold-dark);
-  --color-gold-soft: var(--gold-soft);
   --color-ink: var(--ink);
-  --color-border: var(--border);
   --color-card: var(--card);
-  --font-serif: var(--font-fraunces);
+  --color-border: var(--border);
+  --color-border-on-light: var(--border-on-light);
+  --font-display: var(--font-bricolage);
   --font-sans: var(--font-inter);
 }
 
@@ -47,40 +53,77 @@ body {
 }
 
 h1, h2, h3, h4,
-.font-serif {
-  font-family: var(--font-serif), ui-serif, Georgia, serif;
+.font-display {
+  font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: -0.015em;
 }
 
 ::selection {
-  background: var(--accent-soft);
-  color: var(--accent-dark);
+  background: var(--accent);
+  color: var(--ink);
+}
+
+/* ---- Decorative texture: sparse dot-grid, used sparingly ---- */
+.dot-grid {
+  background-image: radial-gradient(rgba(245, 245, 242, 0.16) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+.dot-grid-light {
+  background-image: radial-gradient(rgba(18, 22, 28, 0.16) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* ---- Hexagon CTA (nav "Contact" button) ---- */
+.hex-cta {
+  clip-path: polygon(24% 4%, 76% 4%, 100% 50%, 76% 96%, 24% 96%, 0% 50%);
 }
 
 /* ---- Motion ---- */
+
+/* One tasteful entrance moment on the hero only, on initial load — not scroll-triggered. */
 @media (prefers-reduced-motion: no-preference) {
-  .reveal {
+  .hero-enter {
     opacity: 0;
-    transform: translateY(18px);
-    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    transform: translateY(14px);
+    animation: hero-enter 0.5s var(--ease-out) forwards;
   }
-  .reveal.is-visible {
+}
+@keyframes hero-enter {
+  to {
     opacity: 1;
     transform: translateY(0);
   }
 }
-
 @media (prefers-reduced-motion: reduce) {
-  .reveal {
+  .hero-enter {
     opacity: 1;
     transform: none;
   }
 }
 
-.hover-lift {
-  transition: transform 0.25s ease-out, box-shadow 0.25s ease-out, border-color 0.25s ease-out;
+/* Button press feedback — 160ms, ease-out, per STANDARDS.md */
+.btn-press {
+  transition: transform 0.16s var(--ease-out), background-color 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
-.hover-lift:hover {
-  transform: translateY(-4px);
+.btn-press:active {
+  transform: scale(0.97);
+}
+
+/* Hover-driven card lift + lime glow — gated to real pointers, respects reduced motion */
+@media (hover: hover) and (pointer: fine) {
+  .hover-lift {
+    transition: transform 0.25s ease-out, border-color 0.25s ease, box-shadow 0.25s ease;
+  }
+  .hover-lift:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+    box-shadow: 0 0 0 1px var(--accent-soft), 0 20px 45px -24px rgba(212, 243, 74, 0.4);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hover-lift:hover {
+    transform: none;
+  }
 }
 
 .link-underline {
@@ -88,8 +131,10 @@ h1, h2, h3, h4,
   background-position: 0 100%;
   background-repeat: no-repeat;
   background-size: 0% 1.5px;
-  transition: background-size 0.25s ease-out;
+  transition: background-size 0.2s ease;
 }
-.link-underline:hover {
-  background-size: 100% 1.5px;
+@media (hover: hover) and (pointer: fine) {
+  .link-underline:hover {
+    background-size: 100% 1.5px;
+  }
 }

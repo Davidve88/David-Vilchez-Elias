@@ -3,7 +3,6 @@ import { isValidLang, languages, getDictionary } from "@/lib/dictionary";
 import { caseStudies } from "@/lib/content";
 import Section from "@/components/Section";
 import WorkArchive from "@/components/WorkArchive";
-import Reveal from "@/components/Reveal";
 import type { Lang } from "@/lib/types";
 
 export function generateStaticParams() {
@@ -22,12 +21,12 @@ export default async function WorkPage({
 
   return (
     <Section className="pt-14">
-      <Reveal className="mb-10 flex flex-col gap-2">
-        <h1 className="font-serif text-4xl font-semibold leading-tight text-foreground sm:text-5xl">
+      <div className="mb-10 flex flex-col gap-2">
+        <h1 className="font-display text-4xl font-extrabold leading-tight text-foreground sm:text-5xl">
           {dict.work.archiveHeading}
         </h1>
         <p className="text-muted">{dict.work.archiveSubheading}</p>
-      </Reveal>
+      </div>
       <WorkArchive lang={lang} caseStudies={caseStudies} />
     </Section>
   );

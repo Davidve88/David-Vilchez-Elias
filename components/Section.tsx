@@ -5,14 +5,13 @@ interface SectionProps {
   children: ReactNode;
   className?: string;
   alt?: boolean;
-  tone?: "default" | "alt" | "ink" | "teal";
+  tone?: "default" | "alt" | "light";
 }
 
 const toneClasses: Record<string, string> = {
   default: "",
   alt: "bg-background-alt",
-  ink: "bg-ink text-background",
-  teal: "bg-teal text-background",
+  light: "bg-background-light text-foreground-on-light",
 };
 
 export default function Section({

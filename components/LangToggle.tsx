@@ -15,11 +15,11 @@ export default function LangToggle({ lang }: { lang: Lang }) {
   }
 
   return (
-    <div className="flex items-center overflow-hidden rounded-full border border-border text-xs font-medium">
+    <div className="flex items-center overflow-hidden rounded-full border border-border text-xs font-semibold">
       <Link
         href={pathFor("en")}
         className={`px-2.5 py-1.5 transition-colors ${
-          lang === "en" ? "bg-accent text-white" : "text-muted hover:text-foreground"
+          lang === "en" ? "bg-accent text-ink" : "text-muted hover:text-foreground"
         }`}
       >
         EN
@@ -27,7 +27,7 @@ export default function LangToggle({ lang }: { lang: Lang }) {
       <Link
         href={pathFor("es")}
         className={`px-2.5 py-1.5 transition-colors ${
-          lang === "es" ? "bg-accent text-white" : "text-muted hover:text-foreground"
+          lang === "es" ? "bg-accent text-ink" : "text-muted hover:text-foreground"
         }`}
       >
         ES

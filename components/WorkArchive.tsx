@@ -26,10 +26,10 @@ export default function WorkArchive({
       <div className="mb-8 flex flex-wrap gap-2">
         <button
           onClick={() => setActive("all")}
-          className={`rounded-full border px-4 py-2 text-sm font-semibold transition-all ${
+          className={`btn-press rounded-full border px-4 py-2 text-sm font-semibold ${
             active === "all"
-              ? "border-ink bg-ink text-background shadow-sm"
-              : "border-border text-muted hover:-translate-y-0.5 hover:border-accent hover:text-accent-dark"
+              ? "border-accent bg-accent text-ink"
+              : "border-border text-muted hover:border-accent hover:text-foreground"
           }`}
         >
           {dict.work.allCategories}
@@ -40,10 +40,10 @@ export default function WorkArchive({
             <button
               key={cat.key}
               onClick={() => setActive(cat.key)}
-              className={`rounded-full border px-4 py-2 text-sm font-semibold transition-all ${
+              className={`btn-press rounded-full border px-4 py-2 text-sm font-semibold ${
                 active === cat.key
-                  ? `${colors.border} ${colors.bg} ${colors.text} shadow-sm`
-                  : "border-border text-muted hover:-translate-y-0.5 hover:border-accent hover:text-accent-dark"
+                  ? `${colors.border} bg-accent text-ink`
+                  : "border-border text-muted hover:border-accent hover:text-foreground"
               }`}
             >
               {cat.label[lang]}

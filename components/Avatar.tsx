@@ -14,15 +14,15 @@ interface AvatarProps {
 export default function Avatar({ size = 160, className = "" }: AvatarProps) {
   return (
     <div
-      className={`relative shrink-0 overflow-hidden rounded-full border-4 border-card bg-accent-soft shadow-sm ${className}`}
-      style={{ width: size, height: size }}
+      className={`relative shrink-0 overflow-hidden rounded-xl border border-border bg-background-alt ${className}`}
+      style={{ width: size, height: size * 1.15 }}
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src="/headshot.jpg"
         alt="David Vilchez Elias"
         width={size}
-        height={size}
+        height={size * 1.15}
         className="h-full w-full object-cover"
         onError={(e) => {
           const target = e.currentTarget;
@@ -32,8 +32,8 @@ export default function Avatar({ size = 160, className = "" }: AvatarProps) {
         }}
       />
       <div
-        className="absolute inset-0 hidden items-center justify-center font-serif text-accent-dark"
-        style={{ fontSize: size * 0.34 }}
+        className="absolute inset-0 hidden items-center justify-center font-display font-bold text-accent"
+        style={{ fontSize: size * 0.3 }}
       >
         DV
       </div>

@@ -57,7 +57,7 @@ export default function ContactForm({ lang }: { lang: Lang }) {
           name="name"
           type="text"
           required
-          className="w-full rounded-xl border border-border bg-card px-4 py-2.5 text-foreground outline-none transition-all focus:border-accent focus:ring-2 focus:ring-accent-soft"
+          className="w-full rounded-xl border border-border bg-background-alt px-4 py-2.5 text-foreground outline-none transition-all focus:border-accent focus:ring-2 focus:ring-accent-soft"
         />
       </div>
       <div>
@@ -69,7 +69,7 @@ export default function ContactForm({ lang }: { lang: Lang }) {
           name="email"
           type="email"
           required
-          className="w-full rounded-xl border border-border bg-card px-4 py-2.5 text-foreground outline-none transition-all focus:border-accent focus:ring-2 focus:ring-accent-soft"
+          className="w-full rounded-xl border border-border bg-background-alt px-4 py-2.5 text-foreground outline-none transition-all focus:border-accent focus:ring-2 focus:ring-accent-soft"
         />
       </div>
       <div>
@@ -81,23 +81,23 @@ export default function ContactForm({ lang }: { lang: Lang }) {
           name="message"
           rows={5}
           required
-          className="w-full resize-none rounded-xl border border-border bg-card px-4 py-2.5 text-foreground outline-none transition-all focus:border-accent focus:ring-2 focus:ring-accent-soft"
+          className="w-full resize-none rounded-xl border border-border bg-background-alt px-4 py-2.5 text-foreground outline-none transition-all focus:border-accent focus:ring-2 focus:ring-accent-soft"
         />
       </div>
 
       <button
         type="submit"
         disabled={status === "sending"}
-        className="mt-2 inline-flex items-center justify-center rounded-full bg-accent px-6 py-3 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-accent-dark hover:shadow-lg disabled:translate-y-0 disabled:opacity-60 disabled:shadow-none"
+        className="btn-press mt-2 inline-flex items-center justify-center rounded-full bg-accent px-6 py-3 text-sm font-bold text-ink hover:bg-accent-dark disabled:opacity-60"
       >
         {status === "sending" ? dict.contact.sending : dict.contact.send}
       </button>
 
       {status === "success" && (
-        <p className="text-sm font-medium text-accent-dark">{dict.contact.success}</p>
+        <p className="text-sm font-medium text-accent">{dict.contact.success}</p>
       )}
       {status === "error" && (
-        <p className="text-sm font-medium text-red-700">{errorMsg}</p>
+        <p className="text-sm font-medium text-red-400">{errorMsg}</p>
       )}
     </form>
   );

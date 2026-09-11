@@ -62,27 +62,31 @@ export const categories: {
   },
 ];
 
-/** Visual accent identity per category — colors only, no copy. */
+/**
+ * Visual identity per category — a single deliberate accent (lime), not a
+ * hue-per-category system. Category identity is carried by the label text,
+ * not by color-coding.
+ */
 export const categoryColors: Record<
   CaseStudyCategory,
   { text: string; bg: string; border: string; dot: string }
 > = {
   "brand-strategy": {
-    text: "text-accent-dark",
-    bg: "bg-accent-soft",
+    text: "text-accent",
+    bg: "bg-white/5",
     border: "border-accent",
     dot: "bg-accent",
   },
   innovation: {
-    text: "text-teal-dark",
-    bg: "bg-teal-soft",
-    border: "border-teal",
-    dot: "bg-teal",
+    text: "text-accent",
+    bg: "bg-white/5",
+    border: "border-accent",
+    dot: "bg-accent",
   },
   "digital-marketing": {
-    text: "text-gold-dark",
-    bg: "bg-gold-soft",
-    border: "border-gold",
-    dot: "bg-gold",
+    text: "text-accent",
+    bg: "bg-white/5",
+    border: "border-accent",
+    dot: "bg-accent",
   },
 };
