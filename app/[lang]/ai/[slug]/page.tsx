@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { isValidLang, languages, getDictionary } from "@/lib/dictionary";
 import { aiProjects, getAIProjectBySlug } from "@/lib/content";
 import Section from "@/components/Section";
+import Reveal from "@/components/Reveal";
 import type { Lang } from "@/lib/types";
 
 export function generateStaticParams() {
@@ -28,60 +29,63 @@ export default async function AIProjectPage({
     <Section className="pt-14">
       <Link
         href={`/${lang}#ai-projects`}
-        className="mb-8 inline-flex items-center gap-1.5 text-sm font-medium text-accent hover:underline"
+        className="link-underline mb-8 inline-flex items-center gap-1.5 text-sm font-semibold text-accent"
       >
         <span aria-hidden>&larr;</span> {dict.ai.backToHome}
       </Link>
 
-      <p className="mb-3 text-xs font-medium uppercase tracking-wide text-accent">
-        {project.builtWith[lang]}
-      </p>
+      <Reveal>
+        <p className="mb-3 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-teal-dark">
+          <span className="inline-block h-1.5 w-1.5 rounded-full bg-teal" aria-hidden />
+          {project.builtWith[lang]}
+        </p>
 
-      <h1 className="mb-4 font-serif text-3xl font-semibold leading-tight text-foreground sm:text-4xl">
-        {project.title[lang]}
-      </h1>
+        <h1 className="mb-4 font-serif text-4xl font-semibold leading-[1.05] tracking-tight text-foreground sm:text-5xl">
+          {project.title[lang]}
+        </h1>
 
-      <p className="mb-10 max-w-2xl text-lg text-muted">{project.tagline[lang]}</p>
+        <p className="mb-10 max-w-2xl text-lg text-muted">{project.tagline[lang]}</p>
 
-      <div className="mb-10 flex flex-wrap items-center gap-3">
-        <a
-          href={project.url}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center gap-1.5 rounded-full bg-accent px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-accent-dark"
-        >
-          {dict.ai.launchTool} <span aria-hidden>&rarr;</span>
-        </a>
-        {lang === "es" && (
-          <span className="text-sm font-medium text-muted">{dict.ai.englishTool}</span>
-        )}
-      </div>
+        <div className="mb-10 flex flex-wrap items-center gap-3">
+          <a
+            href={project.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 rounded-full bg-teal px-6 py-3 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-teal-dark hover:shadow-lg"
+          >
+            {dict.ai.launchTool} <span aria-hidden>&rarr;</span>
+          </a>
+          {lang === "es" && (
+            <span className="text-sm font-medium text-muted">{dict.ai.englishTool}</span>
+          )}
+        </div>
+      </Reveal>
 
       <div className="flex flex-col gap-10">
-        <div>
-          <h2 className="mb-3 font-serif text-xl font-semibold text-foreground">
+        <Reveal>
+          <h2 className="mb-3 font-serif text-2xl font-semibold text-foreground">
             {dict.ai.problem}
           </h2>
           <p className="max-w-3xl text-base leading-relaxed text-foreground/85">
             {project.problem[lang]}
           </p>
-        </div>
-        <div>
-          <h2 className="mb-3 font-serif text-xl font-semibold text-foreground">
+        </Reveal>
+        <Reveal delay={60}>
+          <h2 className="mb-3 font-serif text-2xl font-semibold text-foreground">
             {dict.ai.whoFor}
           </h2>
           <p className="max-w-3xl text-base leading-relaxed text-foreground/85">
             {project.whoFor[lang]}
           </p>
-        </div>
-        <div>
-          <h2 className="mb-3 font-serif text-xl font-semibold text-foreground">
+        </Reveal>
+        <Reveal delay={120}>
+          <h2 className="mb-3 font-serif text-2xl font-semibold text-foreground">
             {dict.ai.howItWorks}
           </h2>
           <p className="max-w-3xl text-base leading-relaxed text-foreground/85">
             {project.howItWorks[lang]}
           </p>
-        </div>
+        </Reveal>
       </div>
     </Section>
   );

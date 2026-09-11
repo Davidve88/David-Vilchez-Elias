@@ -1,8 +1,9 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { isValidLang, languages, getDictionary } from "@/lib/dictionary";
-import { caseStudies, getCaseStudyBySlug, categories } from "@/lib/content";
+import { caseStudies, getCaseStudyBySlug, categories, categoryColors } from "@/lib/content";
 import Section from "@/components/Section";
+import Reveal from "@/components/Reveal";
 import type { Lang } from "@/lib/types";
 
 export function generateStaticParams() {
@@ -26,6 +27,7 @@ export default async function CaseStudyPage({
 
   const categoryLabel = categories.find((c) => c.key === caseStudy.category)
     ?.label[lang];
+  const colors = categoryColors[caseStudy.category];
 
   const sections: { key: keyof typeof dict.caseStudy; content: string }[] = [
     { key: "context", content: caseStudy.context[lang] },
@@ -43,22 +45,25 @@ export default async function CaseStudyPage({
     <Section className="pt-14">
       <Link
         href={`/${lang}/work`}
-        className="mb-8 inline-flex items-center gap-1.5 text-sm font-medium text-accent hover:underline"
+        className="link-underline mb-8 inline-flex items-center gap-1.5 text-sm font-semibold text-accent"
       >
         <span aria-hidden>&larr;</span> {dict.work.backToWork}
       </Link>
 
-      <div className="mb-4 flex items-center gap-2 text-xs font-medium uppercase tracking-wide text-accent">
-        <span>{categoryLabel}</span>
-        <span className="text-border">&middot;</span>
-        <span className="text-muted">{caseStudy.year}</span>
-      </div>
+      <Reveal>
+        <div className="mb-4 flex items-center gap-2 text-xs font-semibold uppercase tracking-wide">
+          <span className={`inline-block h-1.5 w-1.5 rounded-full ${colors.dot}`} aria-hidden />
+          <span className={colors.text}>{categoryLabel}</span>
+          <span className="text-border">&middot;</span>
+          <span className="text-muted">{caseStudy.year}</span>
+        </div>
 
-      <h1 className="mb-6 font-serif text-3xl font-semibold leading-tight text-foreground sm:text-4xl">
-        {caseStudy.title[lang]}
-      </h1>
+        <h1 className="mb-6 font-serif text-4xl font-semibold leading-[1.05] tracking-tight text-foreground sm:text-5xl">
+          {caseStudy.title[lang]}
+        </h1>
+      </Reveal>
 
-      <div className="mb-10 grid grid-cols-2 gap-4 rounded-2xl border border-border bg-card p-6 sm:grid-cols-4">
+      <Reveal delay={80} className="mb-10 grid grid-cols-2 gap-4 rounded-2xl border border-border bg-card p-6 sm:grid-cols-4">
         <div>
           <p className="text-xs uppercase tracking-wide text-muted">
             {dict.caseStudy.client}
@@ -83,13 +88,13 @@ export default async function CaseStudyPage({
           </p>
           <p className="text-sm font-medium text-foreground">{caseStudy.role[lang]}</p>
         </div>
-      </div>
+      </Reveal>
 
       <div className="mb-10 flex flex-wrap gap-2">
         {caseStudy.tags.map((tag) => (
           <span
             key={tag}
-            className="rounded-full bg-accent-soft px-3 py-1 text-xs font-medium text-accent-dark"
+            className={`rounded-full px-3 py-1 text-xs font-medium ${colors.bg} ${colors.text}`}
           >
             {tag}
           </span>
@@ -97,15 +102,15 @@ export default async function CaseStudyPage({
       </div>
 
       <div className="flex flex-col gap-10">
-        {sections.map((section) => (
-          <div key={section.key}>
-            <h2 className="mb-3 font-serif text-xl font-semibold text-foreground">
+        {sections.map((section, i) => (
+          <Reveal key={section.key} delay={i * 40}>
+            <h2 className="mb-3 font-serif text-2xl font-semibold text-foreground">
               {dict.caseStudy[section.key]}
             </h2>
             <p className="max-w-3xl whitespace-pre-line text-base leading-relaxed text-foreground/85">
               {section.content}
             </p>
-          </div>
+          </Reveal>
         ))}
       </div>
     </Section>

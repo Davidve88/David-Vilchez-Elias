@@ -7,15 +7,15 @@ export default function Footer({ lang }: { lang: Lang }) {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="mt-auto w-full border-t border-border bg-background-alt">
-      <div className="mx-auto flex max-w-5xl flex-col gap-4 px-6 py-10 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
+    <footer className="mt-auto w-full border-t border-border bg-ink text-background/80">
+      <div className="mx-auto flex max-w-5xl flex-col gap-4 px-6 py-10 text-sm sm:flex-row sm:items-center sm:justify-between">
         <p>
           &copy; {year} {siteConfig.name}. {dict.footer.rights}
         </p>
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-5">
           <a
             href={`mailto:${siteConfig.email}`}
-            className="hover:text-accent"
+            className="link-underline transition-colors hover:text-accent"
           >
             {siteConfig.email}
           </a>
@@ -23,7 +23,7 @@ export default function Footer({ lang }: { lang: Lang }) {
             href={siteConfig.linkedin}
             target="_blank"
             rel="noopener noreferrer"
-            className="hover:text-accent"
+            className="link-underline transition-colors hover:text-accent"
           >
             LinkedIn
           </a>
